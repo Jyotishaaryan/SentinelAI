@@ -1,0 +1,18 @@
+{
+  "name": "confusion-to-clarity-engine",
+  "version": "1.0.0",
+  "description": "An IT hub project that converts unstructured thoughts into clear goals, root causes, and actionable steps.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node tests/analysis.test.js"
+  },
+  "keywords": [
+    "it-hub",
+    "nlp",
+    "problem-solving",
+    "analysis-engine"
+  ],
+  "author": "IT Hub Team",
+  "license": "MIT"
+}
